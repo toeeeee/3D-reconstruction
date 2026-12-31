@@ -11,6 +11,7 @@ Given a series of images captured from a stereo scanning setup—consisting of a
 For this demo, the pipeline was tested on scans of a **koi fish** model.
 
 ![Setup and Masking Image](assets/setup.png)
+
 *Figure 1: Example masking image showing the koi fish on the calibration checkerboard.*
 
 ## Dataset & Capture Setup
@@ -22,6 +23,7 @@ For this demo, the pipeline was tested on scans of a **koi fish** model.
 * **Resolution:** $1920 \times 1980$ pixels.
 
 ![Gray Code Example](assets/graycode.png)
+
 *Figure 2: Example of a projected Gray code pattern alongside its inverse.*
 
 ## Reconstruction Pipeline
@@ -54,9 +56,11 @@ All core algorithms in `pipeline.py` were modularized and parameterized (with fu
 Without bounding-box pruning or smoothing, the raw mesh from `grab0` was noisy and difficult to recognize, though the general outline and scale texture were captured.
 
 ![Raw Unsmoothed Mesh](assets/raw_mesh.png)
+
 *Figure 3: Koi fish mesh without any smoothing.*
 
 ![Point Cloud and Mask](assets/point_cloud.png)
+
 *Figure 4: Point cloud views (3D, XZ, XY), mixed decoded values, and decoded mask for `grab0`.*
 
 ### After Pruning & Smoothing
